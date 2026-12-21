@@ -19,7 +19,7 @@ The workspace root holds the original context and development instructions. The 
 | Locomotive | Record representative motor measurements before circuit selection. Resolve input limits, protection, keep-alive and safe stopping experimentally. |
 | Protocol | Review pairing, authorization, timeout, encoding, compatibility, update strategy and direct versus hub control. |
 | Identification | Compare readers and placement on steel track. Select independent occupancy sensing separately. |
-| Layout and server | Evaluate hub bus, stack, persistence, topology, dashboard and clock rules against offline scenarios. |
+| Layout and server | Evaluate hub bus, database schema, topology, dashboard and clock rules against offline scenarios. |
 | Release | Define versioning, isolated hardware testing and release evidence before distributing builds. |
 
 There is no blocker to local documentation. Hardware compatibility and safety remain unverified. No license has been selected.
