@@ -13,16 +13,16 @@ The workspace root holds the original context and development instructions. The 
 
 | Topic | Next evidence or decision |
 |---|---|
-| Licensing | Founder reviews the [license candidates](LICENSE_REVIEW.md) and approves terms by artifact type. |
+| Licensing | Check dependency and release obligations under the [approved licenses](LICENSE_REVIEW.md). |
 | Community | Confirm reporting channel, governance and organization permissions. Add a project board if coordination needs grow. |
-| Brand | Review logo, domain, trademark clearance and asset terms. |
+| Brand | Review logo, domain, trademark clearance and artwork approval. |
 | Locomotive | Record representative motor measurements before circuit selection. Resolve input limits, protection, keep-alive and safe stopping experimentally. |
 | Protocol | Review pairing, authorization, timeout, encoding, compatibility, update strategy and direct versus hub control. |
 | Identification | Compare readers and placement on steel track. Select independent occupancy sensing separately. |
 | Layout and server | Evaluate hub bus, database schema, topology, dashboard and clock rules against offline scenarios. |
 | Release | Define versioning, isolated hardware testing and release evidence before distributing builds. |
 
-There is no blocker to local documentation. Hardware compatibility and safety remain unverified. No license has been selected.
+There is no blocker to local documentation. Hardware compatibility and safety remain unverified.
 
 
 These decisions can proceed alongside local server work. The [original checklist](archive/original-phase-plan.csv) is a historical snapshot. Its ordering and status fields are retired.
