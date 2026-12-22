@@ -1,15 +1,28 @@
-# Founder review
+# RailRuntime licensing
 
-These candidates come from PROJECT_CONTEXT.md §23. Every decision is open. This worksheet grants no permissions.
+The founder approved this policy on 2026-12-22. Each repository carries its own terms. The table applies to original RailRuntime material. Preserve third-party licenses and attribution separately.
 
-| Material | Candidate | Decision to record |
+| Material | SPDX identifier | Scope |
 |---|---|---|
-| Decoder, throttle, hub and RFID firmware | MIT | Use the same terms for all four? |
-| Protocol specification and definitions | Apache-2.0 | Include examples, schemas and future generated bindings? |
-| Server, dashboard and economy | MIT or AGPL-3.0 | Which distribution model fits the server? Should the dashboard share it? |
-| Hardware design sources | CERN-OHL-S-2.0 | Identify covered design files, exports and associated documentation. |
-| Guides, architecture, READMEs and community text | CC BY-SA 4.0 | Confirm scope across mixed repositories and treatment of code snippets. |
-| Logo, wordmark, fonts and other assets | Undecided | Define artwork permissions and name usage separately. |
-| Datasets, measurement logs and tooling | Undecided | Decide how to distribute reusable test material. |
+| server | AGPL-3.0-only | Go service, web client, API description, migrations, scripts and tests |
+| decoder, hub, throttle, rfid | GPL-3.0-only | Firmware and supporting code |
+| protocol | Apache-2.0 | Specifications, standalone scenarios, wire definitions and schemas |
+| protocol/reference | GPL-3.0-only | Executable reference implementations, examples and tests |
+| hardware | CERN-OHL-W-2.0 | Design sources and associated fabrication and interface information |
+| docs, architecture, railruntime, .github and general documentation across repositories | CC-BY-SA-4.0 | Guides, READMEs, roadmaps, community text and review templates |
+| branding/assets | Reserved | See the [brand policy](https://github.com/railruntime/branding/blob/main/BRAND_USAGE.md) |
 
-For each approval, record the founder, date, exact license identifier and version, file scope and exceptions. Inventory third-party material and preserve its notices separately. Check mixed repositories for unclear boundaries before adding approved texts and updating contribution guidance.
+Version 3 only applies to both GNU licenses. Treat protocol specifications and manufacturing information according to their scope even when written in Markdown. Mark reusable code samples with the applicable code license. Record rights for datasets, generated bindings and externally sourced material before publishing them. The name and logo do not confer certification or endorsement.
+
+## Firmware distribution
+
+1. Pin the chip, SDK revision, radio components, toolchain and build configuration. Inventory the objects actually linked, including precompiled archives.
+2. Record each component's source location, redistribution terms, notices and available corresponding source. Check the [ESP-IDF licensing guidance](https://docs.espressif.com/projects/esp-idf/en/stable/esp32/COPYRIGHT.html) and the licenses at the exact revisions used.
+3. Resolve any missing source or incompatible terms before distributing the combined binary. Do not assume a system library exclusion or linking exception. No RailRuntime exception has been approved.
+4. Package the matching source, modifications, build scripts and notices. Check GPLv3 section 6 for installation information required when conveying a User Product.
+
+No firmware build has been audited. See [GPLv3](https://www.gnu.org/licenses/gpl-3.0.html) for the complete terms.
+
+## Release review
+
+Keep license texts with distributed copies. For the server, check [distribution notes](https://github.com/railruntime/server/blob/main/docs/licensing.md). For hardware, make the covered design source available to recipients in editable form and document interfaces to other modules. A release of a product needs its own review of the actual parts, dependencies and notices.
