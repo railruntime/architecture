@@ -3,6 +3,7 @@
 Canonical home for proposed architecture, decisions, specifications and the ecosystem roadmap.
 
 - [Ecosystem roadmap](ROADMAP.md) and [progress against the original goals](ROADMAP.md#progress-against-the-original-goals)
+- [Proposed route comparison and current host test results](ROADMAP.md#now--compare-route-decisions)
 - [Licensing by component](LICENSE_REVIEW.md)
 - [System context](SYSTEM_CONTEXT.md)
 - [Decision records](adr/README.md)
