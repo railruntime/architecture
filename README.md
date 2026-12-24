@@ -2,7 +2,7 @@
 
 Canonical home for proposed architecture, decisions, specifications and the ecosystem roadmap.
 
-- [Roadmap](ROADMAP.md)
+- [Ecosystem roadmap](ROADMAP.md) and [progress against the original goals](ROADMAP.md#progress-against-the-original-goals)
 - [Licensing by component](LICENSE_REVIEW.md)
 - [System context](SYSTEM_CONTEXT.md)
 - [Decision records](adr/README.md)
