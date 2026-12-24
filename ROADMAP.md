@@ -7,6 +7,7 @@ The working branches support a PostgreSQL roster, physical layout drawings, reco
 - Run a carload from a supplier to a customer. Form a powered consist, open the layout throttle from the order, follow the switching steps and record moves separately. Check that a second operator can pick up the work.
 - Compare per-unit direction, calibration and braking on the layout and host benches. Review ownership and independent stop behavior with two to four simulated decoders. Try uneven delays and extended runs.
 - Interrupt the server during a handheld run. Review [recovered history](adr/0004-offline-history.md) and confirm that a restart never resumes motion. Review retention, conflicts and gaps with operators.
+- Rehearse [simulated RFID observations](adr/0005-rfid-observations.md) with unknown tags, repeated reads, delayed files and missed cars.
 
 ## Next — Prepare isolated board trials
 
