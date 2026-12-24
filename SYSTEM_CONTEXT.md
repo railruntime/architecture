@@ -6,9 +6,11 @@
 
 An operator opens the local application in a browser, creates a railroad and adds equipment. The server stores the roster locally. A road number is a display value. Each record keeps its own stable ID even if the operator changes a number or assigns a tag later.
 
-A future manual location entry could record where the operator placed a car. Preserve its source and time separately from a reader sighting or an inferred position. Recording a move must never issue a physical movement command.
+A manual location entry records where the operator placed a car. Preserve its source and time separately from a reader sighting or an inferred position. Recording a move must never issue a physical movement command.
 
-The remaining sections describe independent design possibilities. The [first demo](https://github.com/railruntime/server/blob/main/ROADMAP.md) requires none of these devices.
+The layout throttle can open from a freight assignment and display switching steps. Each virtual locomotive uses its own settings. The route uses mean simulated speed and remains in motion until the last unit stops. Driving does not record a move. The layout cab and decoder bench have independent ownership.
+
+The desktop bench rehearses browser and handheld control with simulated peers. Browser groups coordinate independent grants. A stop can reach only some members. Each decoder retains local supervision. [Offline history](adr/0004-offline-history.md) never grants control. The remaining sections describe physical design possibilities.
 
 ## Standalone locomotive control
 

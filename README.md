@@ -6,6 +6,7 @@ Canonical home for proposed architecture, decisions, specifications and the ecos
 - [Licensing by component](LICENSE_REVIEW.md)
 - [System context](SYSTEM_CONTEXT.md)
 - [Decision records](adr/README.md)
+- [Offline history and replay boundaries](adr/0004-offline-history.md)
 - [Device identity and control ownership](adr/0003-controller-identity.md) (proposed)
 - [RFC process](rfcs/README.md)
 
