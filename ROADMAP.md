@@ -6,6 +6,8 @@
 
 The [server roadmap](https://github.com/railruntime/server/blob/main/ROADMAP.md) holds the working checklist. The first demo needs no ESP32, physical layout or cloud account. [Foundation decisions](FOUNDATION.md) can proceed separately.
 
+The host bench now exercises [device identity and ownership](adr/0003-controller-identity.md). Review the proposed model before extending pairing to multiple physical controllers.
+
 ## Next — Try a manual operating session
 
 One possibility is to name a yard and an industry, move a hopper between them by hand, and record the move in the browser. Try it on a real layout or entirely on screen. See whether a location history, a switching list or something else would help most.
